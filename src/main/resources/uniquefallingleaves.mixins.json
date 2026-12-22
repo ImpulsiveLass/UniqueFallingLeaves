@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "minVersion": "0.8.5",
+  "package": "net.impulse.uniquefallingleaves.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "uniquefallingleaves-refmap.json",
+  "client": [
+    "LeafTickMixin",
+    "MinecraftClientMixin",
+    "NativeImageAccessor",
+    "ParticleEngineAccessor",
+    "ParticleManagerMixin",
+    "NoCherryLeavesParticlesMixin",
+    "AetherLeavesMixin",
+    "AetherReduxMixin",
+    "AetherReduxMixin2",
+    "AetherReduxMixin3",
+    "DeepAetherMixin",
+    "DeepAetherMixin2",
+    "BWGMixin",
+    "QuarkMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+  ]
+}
